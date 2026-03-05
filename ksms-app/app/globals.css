@@ -1,0 +1,151 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-cormorant: "Cormorant Garamond", Georgia, serif;
+  --font-nunito: "Nunito", system-ui, sans-serif;
+
+  --color-navy-900: #061940;
+  --color-navy-800: #0A2555;
+  --color-navy-700: #0F3570;
+  --color-gold-500: #C8951F;
+  --color-gold-400: #E8B241;
+  --color-cream: #FAF8F4;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    color: #1a1a2e;
+    background: #FAF8F4;
+    font-family: var(--font-nunito), system-ui, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-cormorant), Georgia, serif;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #C8951F;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+}
+
+@layer components {
+  .section-padding {
+    @apply py-20 md:py-28;
+  }
+
+  .container-max {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .gold-text {
+    @apply text-gold-500;
+  }
+
+  .navy-text {
+    @apply text-navy-900;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center gap-2 px-7 py-3.5 bg-navy-900 text-white font-body font-semibold text-base rounded-full
+    hover:bg-navy-700 active:scale-95 transition-all duration-200 shadow-elegant;
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center gap-2 px-7 py-3.5 bg-gold-gradient text-white font-body font-semibold text-base rounded-full
+    hover:shadow-gold active:scale-95 transition-all duration-200;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center gap-2 px-7 py-3.5 border-2 border-navy-900 text-navy-900 font-body font-semibold text-base rounded-full
+    hover:bg-navy-900 hover:text-white active:scale-95 transition-all duration-200;
+  }
+
+  .btn-outline-white {
+    @apply inline-flex items-center gap-2 px-7 py-3.5 border-2 border-white/70 text-white font-body font-semibold text-base rounded-full
+    hover:bg-white hover:text-navy-900 active:scale-95 transition-all duration-200;
+  }
+
+  .card-base {
+    @apply bg-white rounded-3xl shadow-card hover:shadow-card-hover transition-all duration-300;
+  }
+
+  .section-label {
+    @apply inline-flex items-center gap-2 text-gold-500 font-body font-semibold text-sm uppercase tracking-widest;
+  }
+
+  .section-title {
+    @apply font-display text-4xl md:text-5xl text-navy-900 leading-tight;
+  }
+
+  .section-subtitle {
+    @apply text-navy-700/70 text-lg leading-relaxed font-body;
+  }
+
+  .divider-gold {
+    @apply w-16 h-0.5 bg-gold-gradient rounded-full;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .bg-gold-gradient {
+    background: linear-gradient(135deg, #A67918 0%, #C8951F 50%, #E8B241 100%);
+  }
+
+  .bg-navy-gradient {
+    background: linear-gradient(135deg, #061940 0%, #0F3570 50%, #0A2555 100%);
+  }
+
+  .text-gradient-gold {
+    background: linear-gradient(135deg, #C8951F, #E8B241);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-gradient-navy {
+    background: linear-gradient(135deg, #061940, #0F3570);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF8F4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #0A2555;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0F3570;
+}
+
+/* Selection highlight */
+::selection {
+  background: rgba(200, 149, 31, 0.2);
+  color: #061940;
+}
