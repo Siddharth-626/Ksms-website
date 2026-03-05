@@ -1,0 +1,78 @@
+import { Teacher } from "@/types";
+
+export const teachers: Teacher[] = [
+  {
+    id: "t1",
+    name: "Mrs. Kavitha Rajan",
+    subject: "Mathematics",
+    qualification: "M.Sc., B.Ed.",
+    experience: 18,
+    photoUrl: "https://ui-avatars.com/api/?name=Kavitha+Rajan&background=0F3570&color=E8B241&size=200&font-size=0.4",
+    bio: "Specialist in higher-secondary mathematics with a focus on problem-solving strategies.",
+  },
+  {
+    id: "t2",
+    name: "Mr. Suresh Kumar",
+    subject: "Physics",
+    qualification: "M.Sc. Physics, B.Ed.",
+    experience: 15,
+    photoUrl: "https://ui-avatars.com/api/?name=Suresh+Kumar&background=0F3570&color=E8B241&size=200&font-size=0.4",
+    bio: "Expert in conceptual physics education with hands-on laboratory methodology.",
+  },
+  {
+    id: "t3",
+    name: "Mrs. Priya Shanmugam",
+    subject: "English Literature",
+    qualification: "M.A. English, B.Ed.",
+    experience: 20,
+    photoUrl: "https://ui-avatars.com/api/?name=Priya+Shanmugam&background=0F3570&color=E8B241&size=200&font-size=0.4",
+    bio: "Passionate about cultivating reading habits and strong communication skills.",
+  },
+  {
+    id: "t4",
+    name: "Mr. Anand Murugan",
+    subject: "Chemistry",
+    qualification: "M.Sc. Chemistry, B.Ed.",
+    experience: 12,
+    photoUrl: "https://ui-avatars.com/api/?name=Anand+Murugan&background=0F3570&color=E8B241&size=200&font-size=0.4",
+    bio: "Advocates for inquiry-based learning to spark curiosity in chemistry.",
+  },
+  {
+    id: "t5",
+    name: "Mrs. Lakshmi Devi",
+    subject: "Biology",
+    qualification: "M.Sc. Zoology, B.Ed.",
+    experience: 16,
+    photoUrl: "https://ui-avatars.com/api/?name=Lakshmi+Devi&background=0F3570&color=E8B241&size=200&font-size=0.4",
+    bio: "Dedicated to developing scientific temper through practical and visual learning.",
+  },
+  {
+    id: "t6",
+    name: "Mr. Rajesh Pandian",
+    subject: "Computer Science",
+    qualification: "M.C.A., B.Ed.",
+    experience: 10,
+    photoUrl: "https://ui-avatars.com/api/?name=Rajesh+Pandian&background=0F3570&color=E8B241&size=200&font-size=0.4",
+    bio: "Teaches programming concepts with real-world application projects.",
+  },
+  {
+    id: "t7",
+    name: "Mrs. Sumathi Arumugam",
+    subject: "Tamil",
+    qualification: "M.A. Tamil, B.Ed.",
+    experience: 22,
+    photoUrl: "https://ui-avatars.com/api/?name=Sumathi+Arumugam&background=0F3570&color=E8B241&size=200&font-size=0.4",
+    bio: "Cherishes Tamil literature and culture, ensuring language pride among students.",
+  },
+  {
+    id: "t8",
+    name: "Mr. Karthikeyan S.",
+    subject: "Physical Education",
+    qualification: "M.P.Ed.",
+    experience: 14,
+    photoUrl: "https://ui-avatars.com/api/?name=Karthikeyan+S&background=0F3570&color=E8B241&size=200&font-size=0.4",
+    bio: "Champions athletic excellence and team spirit across all sports disciplines.",
+  },
+];
+
+export const featuredTeachers = teachers.slice(0, 4);
