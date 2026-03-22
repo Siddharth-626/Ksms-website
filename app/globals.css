@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #10213d;
+}
+
+body {
+  background: radial-gradient(circle at top, rgba(27, 77, 140, 0.06), transparent 30%), var(--background);
+  color: var(--foreground);
+}
+
+.glass {
+  @apply bg-white/70 backdrop-blur-xl border border-white/60 shadow-soft;
+}
